@@ -5,7 +5,7 @@ module.exports = {
     name: "owner",
     aliases: ["admininfo", "info", "ownerinfo"],
     version: "3.0",
-    author: "Siam Ahmed Saan ",
+    author: "Azyx Rez  ",
     countDown: 5,
     role: 0,
     shortDescription: { en: "Show owner information" },
@@ -15,16 +15,16 @@ module.exports = {
 
   onStart: async function ({ api, event, message }) {
 
-    const ownerName = "Siam Ahmed Saan ";
-    const ownerAge = "23";
-    const fbName = "𝗦𝗮𝗮𝗻 𝗘𝘅𝗵𝗮𝘂𝘀𝘁𝗲𝗱";
-    const messenger = "https://www.facebook.com/siam.ahmed.491801";
-    const whatsapp = "stfu";
-    const telegram = "@Saan's-Supremacy";
-    const address = "Gulshan Rd 133, Dhaka, Bangladesh";
+    const ownerName = "Fahad Mridha ";
+    const ownerAge = "96";
+    const fbName = "𝗜𝘀𝗵𝘂𝘂 𝗖𝘂𝘁𝗶𝗲";
+    const messenger = "https://www.facebook.com/share/19xebdtDjS/";
+    const whatsapp = "";
+    const telegram = "";
+    const address = "Brahmanbaria";
     const religion = "Islam";
     const apiServer = "https://saan-apis.vercel.app";
-    const relationship = "In a relationship with Mahuya Adhikari";
+    const relationship = "Single";
     const videoLink = "https://files.catbox.moe/vd43nx.mp4";
     const timeBD = moment().tz("Asia/Dhaka");
     

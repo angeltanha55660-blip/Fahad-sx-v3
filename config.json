@@ -25,23 +25,23 @@
     "ignoreCommand": []
   },
   "adminBot": [
-    "100075454605535"
+    "61595280220384"
   ],
   "developer": [
-    "100075454605535",
-    "61590577010298",
-    "61577714644176"
+    "61595280220384",
+    "",
+    "61595280220384"
   ],
   "vipuser": [
-    "61592084390757"
+    "61595280220384"
   ],
   "premium": [
-    "100075454605535",
-    "61590577010298",
-    "61577714644176"
+    "61595280220384",
+    "",
+    ""
   ],
   "creator": [
-    "100075454605535"
+    "61595280220384"
   ],
   "reactBy": {
     "delete": [
@@ -69,7 +69,7 @@
     "whiteListIds": [],
     "notes": "if you enable this feature, only the ids in the whiteListIds section can use the bot"
   },
-  "nickNameBot": "𝗦𝗮𝗮𝗻 𝗘𝘅𝗵𝗮𝘂𝘀𝘁𝗲𝗱",
+  "nickNameBot": "𝙄𝙨𝙝𝙪𝙪 𝙘𝙪𝙩𝙞𝙚",
   "prefix": "/",
   "database": {
     "type": "sqlite",
@@ -187,8 +187,8 @@
     "notes": "Document here: https://github.com/ntkhang03/fb-chat-api/blob/master/DOCS.md#apisetoptionsoptions "
   },
   "devUsers": [
-    "100075454605535",
-    "61577714644176",
-    "61590577010298"
+    "61595280220384",
+    "",
+    ""
   ]
 }

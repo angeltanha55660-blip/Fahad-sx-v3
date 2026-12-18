@@ -25,7 +25,7 @@ module.exports = {
     const religion = "Islam";
     const apiServer = "https://saan-apis.vercel.app";
     const relationship = "Single";
-    const videoLink = "https://files.catbox.moe/vd43nx.mp4";
+    const videoLink = "https://files.catbox.moe/9h7ng5.jpg";
     const timeBD = moment().tz("Asia/Dhaka");
     
     const infoMsg = 

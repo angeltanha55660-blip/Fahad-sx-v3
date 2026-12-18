@@ -70,7 +70,7 @@
     "notes": "if you enable this feature, only the ids in the whiteListIds section can use the bot"
   },
   "nickNameBot": "𝙄𝙨𝙝𝙪𝙪 𝙘𝙪𝙩𝙞𝙚",
-  "prefix": "/",
+  "prefix": "-",
   "database": {
     "type": "sqlite",
     "uriMongodb": "",

@@ -3,13 +3,13 @@ const axios = require("axios");
 const path = require("path");
 const { getPrefix } = global.utils;
 const { commands, aliases } = global.GoatBot;
-const doNotDelete = "〲 𝗦𝗮𝗮𝗻 𝗘𝘅𝗵𝗮𝘂𝘀𝘁𝗲𝗱 〲";
+const doNotDelete = "〲 𝗜𝘀𝗵𝘂𝘂 𝗖𝘂𝘁𝗶𝗲 〲";
 
 module.exports = {
  config: {
  name: "help",
  version: "1.25",
- author: "Siam Ahmed Saan ",
+ author: "Azyx Rez",
  countDown: 5,
  role: 0,
  shortDescription: { en: "View command usage" },
